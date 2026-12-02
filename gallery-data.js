@@ -91,5 +91,22 @@ window.salonGallery = [
       "es": "Video del salón",
       "ja": "サロンの動画"
     }
+  },
+  {
+    "type": "menu",
+    "src": "assets/gallery/updated-menu-cover.svg",
+    "target": "menu.html",
+    "title": {
+      "en": "Updated service menu — 55 services",
+      "zh-CN": "更新服务菜单 — 55项服务",
+      "es": "Menú actualizado — 55 servicios",
+      "ja": "更新サービスメニュー — 55サービス"
+    },
+    "alt": {
+      "en": "Cover for the updated salon service menu with 11 categories",
+      "zh-CN": "包含11个分类的更新沙龙服务菜单封面",
+      "es": "Portada del menú actualizado con 11 categorías",
+      "ja": "11カテゴリーの更新サロンメニュー表紙"
+    }
   }
 ];

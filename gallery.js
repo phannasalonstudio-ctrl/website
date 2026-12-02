@@ -1,11 +1,10 @@
 'use strict';
 const galleryText={
- en:{filters:['All work','Finished looks','Before & after','Videos'],empty:['Our gallery is coming soon.','Finished looks are coming soon.','Transformations are coming soon.','Studio videos are coming soon.'],copy:'Customer photos, transformations, and videos will appear here as they are added.',before:'Before',after:'After',close:'Close photo',view:'View photo',count:n=>`${n} gallery item${n===1?'':'s'}`,description:'Explore finished looks, before-and-after photos, and videos from Phanna So Salon Studio.'},
- 'zh-CN':{filters:['全部作品','造型作品','前后对比','视频'],empty:['作品集即将上线。','造型作品即将上线。','前后对比即将上线。','工作室视频即将上线。'],copy:'客户照片、前后对比和视频将在添加后展示于此。',before:'之前',after:'之后',close:'关闭照片',view:'查看照片',count:n=>`${n} 项作品`,description:'探索 Phanna So Salon Studio 的造型作品、前后对比照片和视频。'},
- es:{filters:['Todo','Looks terminados','Antes y después','Videos'],empty:['Nuestra galería estará disponible pronto.','Próximamente: looks terminados.','Próximamente: transformaciones.','Próximamente: videos del estudio.'],copy:'Las fotos de clientes, transformaciones y videos aparecerán aquí a medida que se añadan.',before:'Antes',after:'Después',close:'Cerrar foto',view:'Ver foto',count:n=>`${n} elemento${n===1?'':'s'}`,description:'Descubre looks terminados, fotos de antes y después y videos de Phanna So Salon Studio.'},
- ja:{filters:['すべて','仕上がり','ビフォー＆アフター','動画'],empty:['ギャラリーは近日公開予定です。','仕上がり写真は近日公開予定です。','ビフォー＆アフターは近日公開予定です。','スタジオ動画は近日公開予定です。'],copy:'お客さまの写真、ビフォー＆アフター、動画を順次掲載します。',before:'ビフォー',after:'アフター',close:'写真を閉じる',view:'写真を見る',count:n=>`${n}件の作品`,description:'Phanna So Salon Studioの仕上がり写真、ビフォー＆アフター、動画をご覧ください。'}
+ en:{filters:['All photos & videos','Meet Phanna','Finished looks','Service menu','Before & after','Videos'],empty:['Our gallery is coming soon.','Phanna’s photos are coming soon.','Finished looks are coming soon.','The updated service menu is ready to view.','Transformations are coming soon.','Studio videos are coming soon.'],copy:'Customer photos, transformations, and videos will appear here as they are added.',before:'Before',after:'After',close:'Close photo',view:'View photo',count:n=>`${n} gallery item${n===1?'':'s'}`,description:'Explore finished looks, the updated service menu, and videos from Phanna So Salon Studio.'},
+ 'zh-CN':{filters:['全部照片与视频','认识 Phanna','造型作品','服务菜单','前后对比','视频'],empty:['作品集即将上线。','Phanna 的照片即将上线。','造型作品即将上线。','更新后的服务菜单已可查看。','前后对比即将上线。','工作室视频即将上线。'],copy:'客户照片、前后对比和视频将在添加后展示于此。',before:'之前',after:'之后',close:'关闭照片',view:'查看照片',count:n=>`${n} 项作品`,description:'探索 Phanna So Salon Studio 的造型作品、更新服务菜单和视频。'},
+ es:{filters:['Todas las fotos y videos','Conoce a Phanna','Looks terminados','Menú de servicios','Antes y después','Videos'],empty:['Nuestra galería estará disponible pronto.','Próximamente: fotos de Phanna.','Próximamente: looks terminados.','El menú actualizado está listo para consultar.','Próximamente: transformaciones.','Próximamente: videos del estudio.'],copy:'Las fotos de clientes, transformaciones y videos aparecerán aquí a medida que se añadan.',before:'Antes',after:'Después',close:'Cerrar foto',view:'Ver foto',count:n=>`${n} elemento${n===1?'':'s'}`,description:'Descubre looks terminados, el menú actualizado y videos de Phanna So Salon Studio.'},
+ ja:{filters:['すべての写真・動画','Phannaについて','仕上がり','サービスメニュー','ビフォー＆アフター','動画'],empty:['ギャラリーは近日公開予定です。','Phannaの写真は近日公開予定です。','仕上がり写真は近日公開予定です。','更新メニューをご覧いただけます。','ビフォー＆アフターは近日公開予定です。','スタジオ動画は近日公開予定です。'],copy:'お客さまの写真、ビフォー＆アフター、動画を順次掲載します。',before:'ビフォー',after:'アフター',close:'写真を閉じる',view:'写真を見る',count:n=>`${n}件の作品`,description:'Phanna So Salon Studioの仕上がり写真、更新メニュー、動画をご覧ください。'}
 };
-for(const [lang,labels] of Object.entries({en:['All photos & videos','Meet Phanna','Phanna’s photos are coming soon.'],'zh-CN':['全部照片与视频','认识 Phanna','Phanna 的照片即将上线。'],es:['Todas las fotos y videos','Conoce a Phanna','Próximamente: fotos de Phanna.'],ja:['すべての写真・動画','Phannaについて','Phannaの写真は近日公開予定です。']})){galleryText[lang].filters[0]=labels[0];galleryText[lang].filters.splice(1,0,labels[1]);galleryText[lang].empty.splice(1,0,labels[2]);}
 const slideshowText={
  en:{previous:'Previous',next:'Next',thumbnails:'Choose a photo or video',slideshow:'Gallery slideshow',position:(i,n)=>`${i} of ${n}`,video:'Video'},
  'zh-CN':{previous:'上一张',next:'下一张',thumbnails:'选择照片或视频',slideshow:'作品幻灯片',position:(i,n)=>`${i} / ${n}`,video:'视频'},
@@ -13,7 +12,7 @@ const slideshowText={
  ja:{previous:'前へ',next:'次へ',thumbnails:'写真・動画を選ぶ',slideshow:'ギャラリースライドショー',position:(i,n)=>`${i} / ${n}`,video:'動画'}
 };
 let galleryFilter='photo',slideIndex=0,items=[];
-const filterKeys=['all','portrait','photo','comparison','video'];
+const filterKeys=['all','portrait','photo','menu','comparison','video'];
 const grid=document.querySelector('#gallery-grid'),viewer=document.querySelector('#gallery-viewer');
 const locale=()=>document.documentElement.lang;
 const localized=value=>typeof value==='string'?value:(value?.[locale()]||value?.en||'');
@@ -34,6 +33,8 @@ function selectSlide(index){
  }else if(item.type==='comparison'){
   const pair=document.createElement('div');pair.className='comparison-images';
   for(const key of ['before','after']){const panel=document.createElement('div');panel.append(photo(item[key],t[key]+': '+alt));const label=document.createElement('span');label.textContent=t[key];panel.append(label);pair.append(panel);}stage.append(pair);
+ }else if(item.type==='menu'){
+  const link=document.createElement('a');link.href=item.target||'menu.html';link.className='slide-photo';link.setAttribute('aria-label','Open the updated service menu');link.append(photo(item.src,alt));stage.append(link);
  }else{
   const button=document.createElement('button');button.type='button';button.className='slide-photo';button.ariaLabel=t.view+': '+title;button.append(photo(item.src,alt));
   button.onclick=()=>{viewer.querySelector('img').src=item.src;viewer.querySelector('img').alt=alt;viewer.querySelector('p').textContent=title;viewer.showModal();};stage.append(button);
