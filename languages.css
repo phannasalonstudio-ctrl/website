@@ -29,7 +29,7 @@
 
 .visit .parking-note{font-size:14px;line-height:1.7;margin:0 0 24px;color:var(--muted)}
 
-.family-salon{color:var(--wine);font-size:14px;font-weight:500;letter-spacing:.045em;line-height:1.8;text-wrap:balance}.home-family{margin:0;padding:24px 7% 0;text-align:center}.visit-address>.family-salon{margin:0 0 20px}.menu-intro>.family-salon{font-size:16px;margin:16px 0 24px}
+.family-salon{color:var(--wine);font-size:14px;font-weight:500;letter-spacing:.045em;line-height:1.8;text-wrap:balance}.home-family{margin:0;padding:24px 7% 0;text-align:center}.home-audience{margin:0;padding:0 7% 24px;text-align:center;background:#f8f6ee;font-size:16px}.visit-address>.family-salon{margin:0 0 20px}.menu-intro>.family-salon{font-size:16px;margin:16px 0 24px}
 
 /* Family salon title across home, services, and contact. */
 h2.family-salon{font-family:var(--serif);font-size:clamp(27px,3.3vw,46px);font-weight:400;letter-spacing:-.025em;line-height:1.25;color:var(--wine);text-wrap:balance}h2.home-family{margin:0;padding:38px 7% 8px}.visit-address>h2.family-salon{font-size:clamp(27px,2.5vw,36px);margin:0 0 26px}.menu-intro>h2.family-salon{font-size:clamp(28px,3vw,42px);margin:24px 0 30px}
