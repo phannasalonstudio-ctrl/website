@@ -97,10 +97,10 @@ window.salonGallery = [
     "src": "assets/gallery/updated-menu-cover.svg",
     "target": "menu.html",
     "title": {
-      "en": "Updated service menu — 56 services",
-      "zh-CN": "更新服务菜单 — 56项服务",
-      "es": "Menú actualizado — 56 servicios",
-      "ja": "更新サービスメニュー — 56サービス"
+      "en": "Updated service menu — 58 services",
+      "zh-CN": "更新服务菜单 — 58项服务",
+      "es": "Menú actualizado — 58 servicios",
+      "ja": "更新サービスメニュー — 58サービス"
     },
     "alt": {
       "en": "Cover for the updated salon service menu with 11 categories",
