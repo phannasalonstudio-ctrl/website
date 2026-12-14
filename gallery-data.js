@@ -97,16 +97,16 @@ window.salonGallery = [
     "src": "assets/gallery/updated-menu-cover.svg",
     "target": "menu.html",
     "title": {
-      "en": "Updated service menu — 64 services",
-      "zh-CN": "更新服务菜单 — 64项服务",
-      "es": "Menú actualizado — 64 servicios",
-      "ja": "更新サービスメニュー — 64サービス"
+      "en": "Updated service menu — 62 services",
+      "zh-CN": "更新服务菜单 — 62项服务",
+      "es": "Menú actualizado — 62 servicios",
+      "ja": "更新サービスメニュー — 62サービス"
     },
     "alt": {
-      "en": "Cover for the updated salon service menu with 11 categories",
-      "zh-CN": "包含11个分类的更新沙龙服务菜单封面",
-      "es": "Portada del menú actualizado con 11 categorías",
-      "ja": "11カテゴリーの更新サロンメニュー表紙"
+      "en": "Cover for the updated salon service menu with 10 categories",
+      "zh-CN": "包含10个分类的更新沙龙服务菜单封面",
+      "es": "Portada del menú actualizado con 10 categorías",
+      "ja": "10カテゴリーの更新サロンメニュー表紙"
     }
   }
 ];
