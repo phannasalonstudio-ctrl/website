@@ -251,9 +251,9 @@ window.salonGallery = [
   },
   {
     "type": "photo",
-    "title": "Men's haircut and brow design",
+    "title": "Gentlemen Haircut and Brow Trim",
     "src": "assets/gallery/gentlemen_haircut_brow_4panel.jpeg",
-    "alt": "Men's haircut and brow design"
+    "alt": "Gentlemen Haircut and Brow Trim"
   },
   {
     "type": "photo",
