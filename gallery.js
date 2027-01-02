@@ -24,7 +24,7 @@ function selectSlide(index){
  if(!items.length)return;
  slideIndex=(index+items.length)%items.length;
  const item=items[slideIndex],title=localized(item.title),alt=localized(item.alt)||title,t=copy();
- const stage=grid.querySelector('.slide-stage');stage.querySelector('video')?.pause();stage.replaceChildren();
+ const stage=grid.querySelector('.slide-stage');stage.classList.toggle('slide-stage--ktip',item.src==='assets/gallery/43E5A79F-367B-404E-8F6C-DEAF5C8DEE12.jpeg');stage.querySelector('video')?.pause();stage.replaceChildren();
  if(item.type==='video'){
   const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.src=item.src;video.ariaLabel=title;
   if(item.poster)video.poster=item.poster;
