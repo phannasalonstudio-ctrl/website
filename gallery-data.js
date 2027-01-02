@@ -100,9 +100,9 @@ window.salonGallery = [
   },
   {
     "type": "photo",
-    "title": "Shampoo, Cut & Style — Bob",
+    "title": "Shampoo, Cut & Style — Low Layer",
     "src": "assets/gallery/lady_shampoo_cut_style_bob.jpg",
-    "alt": "Shampoo, Cut & Style — Bob"
+    "alt": "Shampoo, Cut & Style — Low Layer"
   },
   {
     "type": "photo",
