@@ -257,9 +257,9 @@ window.salonGallery = [
   },
   {
     "type": "photo",
-    "title": "Salon gallery photo",
+    "title": "K-Tip Add-On, 2-Tone Color, Black and Mahogany",
     "src": "assets/gallery/43E5A79F-367B-404E-8F6C-DEAF5C8DEE12.jpeg",
-    "alt": "Salon gallery photo"
+    "alt": "K-Tip Add-On, 2-Tone Color, Black and Mahogany"
   },
   {
     "type": "photo",
